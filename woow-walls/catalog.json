@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updated": "2026-11-28",
+ "updated": "2026-11-30",
  "base": "https://evermoredesire.github.io/woow-walls/",
  "categories": [
   {
@@ -71,6 +71,7 @@
     "abstract-11",
     "abstract-13",
     "abstract-14",
+    "abstract-18",
     "space-5",
     "space-12",
     "flowers-8",
@@ -93,19 +94,24 @@
     "cars-13",
     "cars-14",
     "cars-15",
+    "cars-18",
     "abstract-11",
     "abstract-13",
     "flowers-3",
     "flowers-5",
     "flowers-9",
     "city-10",
+    "city-17",
+    "city-18",
     "animals-10",
     "animals-14",
     "ocean-6",
     "ocean-8",
     "ocean-13",
     "ocean-15",
-    "anime-15"
+    "ocean-16",
+    "anime-15",
+    "anime-18"
    ]
   },
   {
@@ -127,6 +133,7 @@
     "space-10",
     "space-12",
     "space-14",
+    "space-18",
     "anime-5"
    ]
   },
@@ -144,6 +151,7 @@
     "cars-9",
     "cars-11",
     "cars-12",
+    "cars-16",
     "city-5",
     "city-6",
     "city-12",
@@ -171,6 +179,9 @@
     "flowers-13",
     "flowers-14",
     "flowers-15",
+    "flowers-16",
+    "flowers-17",
+    "flowers-18",
     "animals-11",
     "anime-3",
     "anime-11"
@@ -191,8 +202,10 @@
     "nature-9",
     "nature-10",
     "nature-12",
+    "nature-17",
     "city-4",
-    "ocean-11"
+    "ocean-11",
+    "ocean-17"
    ]
   }
  ],
@@ -514,6 +527,65 @@
    "bundled": false
   },
   {
+   "id": "nature-16",
+   "title": "Bamboo Grove Mist",
+   "cat": "nature",
+   "tags": [
+    "bamboo",
+    "mist",
+    "forest",
+    "dawn",
+    "green"
+   ],
+   "collections": [],
+   "img": "img/nature-16.webp",
+   "thumb": "thumbs/nature-16.webp",
+   "imgUrl": "https://evermoredesire.github.io/woow-walls/img/nature-16.webp",
+   "thumbUrl": "https://evermoredesire.github.io/woow-walls/thumbs/nature-16.webp",
+   "added": 4,
+   "bundled": false
+  },
+  {
+   "id": "nature-17",
+   "title": "Glacier Lagoon",
+   "cat": "nature",
+   "tags": [
+    "glacier",
+    "lagoon",
+    "icebergs",
+    "mountains",
+    "turquoise"
+   ],
+   "collections": [
+    "peaks"
+   ],
+   "img": "img/nature-17.webp",
+   "thumb": "thumbs/nature-17.webp",
+   "imgUrl": "https://evermoredesire.github.io/woow-walls/img/nature-17.webp",
+   "thumbUrl": "https://evermoredesire.github.io/woow-walls/thumbs/nature-17.webp",
+   "added": 4,
+   "bundled": false
+  },
+  {
+   "id": "nature-18",
+   "title": "Highland Heather Moor",
+   "cat": "nature",
+   "tags": [
+    "heather",
+    "moorland",
+    "golden hour",
+    "purple",
+    "hills"
+   ],
+   "collections": [],
+   "img": "img/nature-18.webp",
+   "thumb": "thumbs/nature-18.webp",
+   "imgUrl": "https://evermoredesire.github.io/woow-walls/img/nature-18.webp",
+   "thumbUrl": "https://evermoredesire.github.io/woow-walls/thumbs/nature-18.webp",
+   "added": 4,
+   "bundled": false
+  },
+  {
    "id": "cars-1",
    "title": "Midnight Neon",
    "cat": "cars",
@@ -825,6 +897,67 @@
    "bundled": false
   },
   {
+   "id": "cars-16",
+   "title": "Formula Pit Lane",
+   "cat": "cars",
+   "tags": [
+    "formula",
+    "race car",
+    "pit lane",
+    "night",
+    "floodlights"
+   ],
+   "collections": [
+    "nightdrive"
+   ],
+   "img": "img/cars-16.webp",
+   "thumb": "thumbs/cars-16.webp",
+   "imgUrl": "https://evermoredesire.github.io/woow-walls/img/cars-16.webp",
+   "thumbUrl": "https://evermoredesire.github.io/woow-walls/thumbs/cars-16.webp",
+   "added": 4,
+   "bundled": false
+  },
+  {
+   "id": "cars-17",
+   "title": "Mountain Hairpin Drift",
+   "cat": "cars",
+   "tags": [
+    "drift",
+    "mountain",
+    "hairpin",
+    "sunset",
+    "sports car"
+   ],
+   "collections": [],
+   "img": "img/cars-17.webp",
+   "thumb": "thumbs/cars-17.webp",
+   "imgUrl": "https://evermoredesire.github.io/woow-walls/img/cars-17.webp",
+   "thumbUrl": "https://evermoredesire.github.io/woow-walls/thumbs/cars-17.webp",
+   "added": 4,
+   "bundled": false
+  },
+  {
+   "id": "cars-18",
+   "title": "Electric Hypercar Dawn",
+   "cat": "cars",
+   "tags": [
+    "electric",
+    "hypercar",
+    "futuristic",
+    "dawn",
+    "coastal"
+   ],
+   "collections": [
+    "golden"
+   ],
+   "img": "img/cars-18.webp",
+   "thumb": "thumbs/cars-18.webp",
+   "imgUrl": "https://evermoredesire.github.io/woow-walls/img/cars-18.webp",
+   "thumbUrl": "https://evermoredesire.github.io/woow-walls/thumbs/cars-18.webp",
+   "added": 4,
+   "bundled": false
+  },
+  {
    "id": "abstract-1",
    "title": "Neon Swirl",
    "cat": "abstract",
@@ -1127,6 +1260,65 @@
    "imgUrl": "https://evermoredesire.github.io/woow-walls/img/abstract-15.webp",
    "thumbUrl": "https://evermoredesire.github.io/woow-walls/thumbs/abstract-15.webp",
    "added": 3,
+   "bundled": false
+  },
+  {
+   "id": "abstract-16",
+   "title": "Crimson Silk Waves",
+   "cat": "abstract",
+   "tags": [
+    "silk",
+    "crimson",
+    "ribbons",
+    "black",
+    "luxury"
+   ],
+   "collections": [],
+   "img": "img/abstract-16.webp",
+   "thumb": "thumbs/abstract-16.webp",
+   "imgUrl": "https://evermoredesire.github.io/woow-walls/img/abstract-16.webp",
+   "thumbUrl": "https://evermoredesire.github.io/woow-walls/thumbs/abstract-16.webp",
+   "added": 4,
+   "bundled": false
+  },
+  {
+   "id": "abstract-17",
+   "title": "Glass Prism Rain",
+   "cat": "abstract",
+   "tags": [
+    "prism",
+    "rainbow",
+    "rain",
+    "glass",
+    "macro"
+   ],
+   "collections": [],
+   "img": "img/abstract-17.webp",
+   "thumb": "thumbs/abstract-17.webp",
+   "imgUrl": "https://evermoredesire.github.io/woow-walls/img/abstract-17.webp",
+   "thumbUrl": "https://evermoredesire.github.io/woow-walls/thumbs/abstract-17.webp",
+   "added": 4,
+   "bundled": false
+  },
+  {
+   "id": "abstract-18",
+   "title": "Midnight Opal Flow",
+   "cat": "abstract",
+   "tags": [
+    "opal",
+    "iridescent",
+    "swirls",
+    "midnight",
+    "black"
+   ],
+   "collections": [
+    "amoled"
+   ],
+   "img": "img/abstract-18.webp",
+   "thumb": "thumbs/abstract-18.webp",
+   "imgUrl": "https://evermoredesire.github.io/woow-walls/img/abstract-18.webp",
+   "thumbUrl": "https://evermoredesire.github.io/woow-walls/thumbs/abstract-18.webp",
+   "added": 4,
    "bundled": false
   },
   {
@@ -1438,6 +1630,65 @@
    "imgUrl": "https://evermoredesire.github.io/woow-walls/img/space-15.webp",
    "thumbUrl": "https://evermoredesire.github.io/woow-walls/thumbs/space-15.webp",
    "added": 3,
+   "bundled": false
+  },
+  {
+   "id": "space-16",
+   "title": "Mars Rover Ridge",
+   "cat": "space",
+   "tags": [
+    "mars",
+    "rover",
+    "ridge",
+    "dusk",
+    "red planet"
+   ],
+   "collections": [],
+   "img": "img/space-16.webp",
+   "thumb": "thumbs/space-16.webp",
+   "imgUrl": "https://evermoredesire.github.io/woow-walls/img/space-16.webp",
+   "thumbUrl": "https://evermoredesire.github.io/woow-walls/thumbs/space-16.webp",
+   "added": 4,
+   "bundled": false
+  },
+  {
+   "id": "space-17",
+   "title": "ISS Night Lights",
+   "cat": "space",
+   "tags": [
+    "ISS",
+    "earth",
+    "night lights",
+    "aurora",
+    "orbit"
+   ],
+   "collections": [],
+   "img": "img/space-17.webp",
+   "thumb": "thumbs/space-17.webp",
+   "imgUrl": "https://evermoredesire.github.io/woow-walls/img/space-17.webp",
+   "thumbUrl": "https://evermoredesire.github.io/woow-walls/thumbs/space-17.webp",
+   "added": 4,
+   "bundled": false
+  },
+  {
+   "id": "space-18",
+   "title": "Crescent Earthrise",
+   "cat": "space",
+   "tags": [
+    "earthrise",
+    "moon",
+    "crescent",
+    "stars",
+    "lunar"
+   ],
+   "collections": [
+    "deepspace"
+   ],
+   "img": "img/space-18.webp",
+   "thumb": "thumbs/space-18.webp",
+   "imgUrl": "https://evermoredesire.github.io/woow-walls/img/space-18.webp",
+   "thumbUrl": "https://evermoredesire.github.io/woow-walls/thumbs/space-18.webp",
+   "added": 4,
    "bundled": false
   },
   {
@@ -1761,6 +2012,69 @@
    "bundled": false
   },
   {
+   "id": "flowers-16",
+   "title": "Magnolia in Bloom",
+   "cat": "flowers",
+   "tags": [
+    "magnolia",
+    "blossom",
+    "spring",
+    "dew",
+    "pink"
+   ],
+   "collections": [
+    "inbloom"
+   ],
+   "img": "img/flowers-16.webp",
+   "thumb": "thumbs/flowers-16.webp",
+   "imgUrl": "https://evermoredesire.github.io/woow-walls/img/flowers-16.webp",
+   "thumbUrl": "https://evermoredesire.github.io/woow-walls/thumbs/flowers-16.webp",
+   "added": 4,
+   "bundled": false
+  },
+  {
+   "id": "flowers-17",
+   "title": "Blue Hydrangea Rain",
+   "cat": "flowers",
+   "tags": [
+    "hydrangea",
+    "blue",
+    "rain",
+    "macro",
+    "lush"
+   ],
+   "collections": [
+    "inbloom"
+   ],
+   "img": "img/flowers-17.webp",
+   "thumb": "thumbs/flowers-17.webp",
+   "imgUrl": "https://evermoredesire.github.io/woow-walls/img/flowers-17.webp",
+   "thumbUrl": "https://evermoredesire.github.io/woow-walls/thumbs/flowers-17.webp",
+   "added": 4,
+   "bundled": false
+  },
+  {
+   "id": "flowers-18",
+   "title": "Desert Cactus Bloom",
+   "cat": "flowers",
+   "tags": [
+    "cactus",
+    "bloom",
+    "desert",
+    "golden hour",
+    "pink"
+   ],
+   "collections": [
+    "inbloom"
+   ],
+   "img": "img/flowers-18.webp",
+   "thumb": "thumbs/flowers-18.webp",
+   "imgUrl": "https://evermoredesire.github.io/woow-walls/img/flowers-18.webp",
+   "thumbUrl": "https://evermoredesire.github.io/woow-walls/thumbs/flowers-18.webp",
+   "added": 4,
+   "bundled": false
+  },
+  {
    "id": "city-1",
    "title": "Skyline Reflections",
    "cat": "city",
@@ -2058,6 +2372,67 @@
    "bundled": false
   },
   {
+   "id": "city-16",
+   "title": "Dubai Marina Night",
+   "cat": "city",
+   "tags": [
+    "dubai",
+    "marina",
+    "skyscrapers",
+    "night",
+    "yachts"
+   ],
+   "collections": [],
+   "img": "img/city-16.webp",
+   "thumb": "thumbs/city-16.webp",
+   "imgUrl": "https://evermoredesire.github.io/woow-walls/img/city-16.webp",
+   "thumbUrl": "https://evermoredesire.github.io/woow-walls/thumbs/city-16.webp",
+   "added": 4,
+   "bundled": false
+  },
+  {
+   "id": "city-17",
+   "title": "Paris Eiffel Dusk",
+   "cat": "city",
+   "tags": [
+    "paris",
+    "eiffel tower",
+    "dusk",
+    "seine",
+    "lights"
+   ],
+   "collections": [
+    "golden"
+   ],
+   "img": "img/city-17.webp",
+   "thumb": "thumbs/city-17.webp",
+   "imgUrl": "https://evermoredesire.github.io/woow-walls/img/city-17.webp",
+   "thumbUrl": "https://evermoredesire.github.io/woow-walls/thumbs/city-17.webp",
+   "added": 4,
+   "bundled": false
+  },
+  {
+   "id": "city-18",
+   "title": "Kyoto Pagoda Dusk",
+   "cat": "city",
+   "tags": [
+    "kyoto",
+    "pagoda",
+    "dusk",
+    "lanterns",
+    "maple"
+   ],
+   "collections": [
+    "golden"
+   ],
+   "img": "img/city-18.webp",
+   "thumb": "thumbs/city-18.webp",
+   "imgUrl": "https://evermoredesire.github.io/woow-walls/img/city-18.webp",
+   "thumbUrl": "https://evermoredesire.github.io/woow-walls/thumbs/city-18.webp",
+   "added": 4,
+   "bundled": false
+  },
+  {
    "id": "animals-1",
    "title": "Scarlet Macaw",
    "cat": "animals",
@@ -2341,6 +2716,63 @@
    "imgUrl": "https://evermoredesire.github.io/woow-walls/img/animals-15.webp",
    "thumbUrl": "https://evermoredesire.github.io/woow-walls/thumbs/animals-15.webp",
    "added": 3,
+   "bundled": false
+  },
+  {
+   "id": "animals-16",
+   "title": "Giant Panda Bamboo",
+   "cat": "animals",
+   "tags": [
+    "panda",
+    "bamboo",
+    "wildlife",
+    "forest",
+    "morning"
+   ],
+   "collections": [],
+   "img": "img/animals-16.webp",
+   "thumb": "thumbs/animals-16.webp",
+   "imgUrl": "https://evermoredesire.github.io/woow-walls/img/animals-16.webp",
+   "thumbUrl": "https://evermoredesire.github.io/woow-walls/thumbs/animals-16.webp",
+   "added": 4,
+   "bundled": false
+  },
+  {
+   "id": "animals-17",
+   "title": "Koala Eucalyptus",
+   "cat": "animals",
+   "tags": [
+    "koala",
+    "eucalyptus",
+    "wildlife",
+    "golden light",
+    "australia"
+   ],
+   "collections": [],
+   "img": "img/animals-17.webp",
+   "thumb": "thumbs/animals-17.webp",
+   "imgUrl": "https://evermoredesire.github.io/woow-walls/img/animals-17.webp",
+   "thumbUrl": "https://evermoredesire.github.io/woow-walls/thumbs/animals-17.webp",
+   "added": 4,
+   "bundled": false
+  },
+  {
+   "id": "animals-18",
+   "title": "Giraffe Savanna Sunset",
+   "cat": "animals",
+   "tags": [
+    "giraffe",
+    "savanna",
+    "sunset",
+    "acacia",
+    "silhouette"
+   ],
+   "collections": [],
+   "img": "img/animals-18.webp",
+   "thumb": "thumbs/animals-18.webp",
+   "imgUrl": "https://evermoredesire.github.io/woow-walls/img/animals-18.webp",
+   "thumbUrl": "https://evermoredesire.github.io/woow-walls/thumbs/animals-18.webp",
+   "added": 4,
    "bundled": false
   },
   {
@@ -2640,6 +3072,67 @@
    "bundled": false
   },
   {
+   "id": "ocean-16",
+   "title": "Coral Reef Sunset",
+   "cat": "ocean",
+   "tags": [
+    "coral reef",
+    "sunset",
+    "fish",
+    "turquoise",
+    "underwater"
+   ],
+   "collections": [
+    "golden"
+   ],
+   "img": "img/ocean-16.webp",
+   "thumb": "thumbs/ocean-16.webp",
+   "imgUrl": "https://evermoredesire.github.io/woow-walls/img/ocean-16.webp",
+   "thumbUrl": "https://evermoredesire.github.io/woow-walls/thumbs/ocean-16.webp",
+   "added": 4,
+   "bundled": false
+  },
+  {
+   "id": "ocean-17",
+   "title": "Emerald Kayak Bay",
+   "cat": "ocean",
+   "tags": [
+    "kayak",
+    "emerald",
+    "bay",
+    "cliffs",
+    "mist"
+   ],
+   "collections": [
+    "peaks"
+   ],
+   "img": "img/ocean-17.webp",
+   "thumb": "thumbs/ocean-17.webp",
+   "imgUrl": "https://evermoredesire.github.io/woow-walls/img/ocean-17.webp",
+   "thumbUrl": "https://evermoredesire.github.io/woow-walls/thumbs/ocean-17.webp",
+   "added": 4,
+   "bundled": false
+  },
+  {
+   "id": "ocean-18",
+   "title": "Ocean Cave Glow",
+   "cat": "ocean",
+   "tags": [
+    "sea cave",
+    "turquoise",
+    "glow",
+    "sunlight",
+    "water"
+   ],
+   "collections": [],
+   "img": "img/ocean-18.webp",
+   "thumb": "thumbs/ocean-18.webp",
+   "imgUrl": "https://evermoredesire.github.io/woow-walls/img/ocean-18.webp",
+   "thumbUrl": "https://evermoredesire.github.io/woow-walls/thumbs/ocean-18.webp",
+   "added": 4,
+   "bundled": false
+  },
+  {
    "id": "minimal-1",
    "title": "Single Leaf",
    "cat": "minimal",
@@ -2924,6 +3417,63 @@
    "imgUrl": "https://evermoredesire.github.io/woow-walls/img/minimal-15.webp",
    "thumbUrl": "https://evermoredesire.github.io/woow-walls/thumbs/minimal-15.webp",
    "added": 3,
+   "bundled": false
+  },
+  {
+   "id": "minimal-16",
+   "title": "Lone Lighthouse Fog",
+   "cat": "minimal",
+   "tags": [
+    "lighthouse",
+    "fog",
+    "minimal",
+    "negative space",
+    "calm"
+   ],
+   "collections": [],
+   "img": "img/minimal-16.webp",
+   "thumb": "thumbs/minimal-16.webp",
+   "imgUrl": "https://evermoredesire.github.io/woow-walls/img/minimal-16.webp",
+   "thumbUrl": "https://evermoredesire.github.io/woow-walls/thumbs/minimal-16.webp",
+   "added": 4,
+   "bundled": false
+  },
+  {
+   "id": "minimal-17",
+   "title": "Snowy Bench Silence",
+   "cat": "minimal",
+   "tags": [
+    "bench",
+    "snow",
+    "minimal",
+    "silence",
+    "winter"
+   ],
+   "collections": [],
+   "img": "img/minimal-17.webp",
+   "thumb": "thumbs/minimal-17.webp",
+   "imgUrl": "https://evermoredesire.github.io/woow-walls/img/minimal-17.webp",
+   "thumbUrl": "https://evermoredesire.github.io/woow-walls/thumbs/minimal-17.webp",
+   "added": 4,
+   "bundled": false
+  },
+  {
+   "id": "minimal-18",
+   "title": "Single Rose Shadow",
+   "cat": "minimal",
+   "tags": [
+    "rose",
+    "shadow",
+    "minimal",
+    "red",
+    "cream"
+   ],
+   "collections": [],
+   "img": "img/minimal-18.webp",
+   "thumb": "thumbs/minimal-18.webp",
+   "imgUrl": "https://evermoredesire.github.io/woow-walls/img/minimal-18.webp",
+   "thumbUrl": "https://evermoredesire.github.io/woow-walls/thumbs/minimal-18.webp",
+   "added": 4,
    "bundled": false
   },
   {
@@ -3233,6 +3783,65 @@
    "imgUrl": "https://evermoredesire.github.io/woow-walls/img/anime-15.webp",
    "thumbUrl": "https://evermoredesire.github.io/woow-walls/thumbs/anime-15.webp",
    "added": 3,
+   "bundled": false
+  },
+  {
+   "id": "anime-16",
+   "title": "Moonlit Fox Shrine",
+   "cat": "anime",
+   "tags": [
+    "fox",
+    "shrine",
+    "moon",
+    "lanterns",
+    "anime"
+   ],
+   "collections": [],
+   "img": "img/anime-16.webp",
+   "thumb": "thumbs/anime-16.webp",
+   "imgUrl": "https://evermoredesire.github.io/woow-walls/img/anime-16.webp",
+   "thumbUrl": "https://evermoredesire.github.io/woow-walls/thumbs/anime-16.webp",
+   "added": 4,
+   "bundled": false
+  },
+  {
+   "id": "anime-17",
+   "title": "Fireworks Summer Festival",
+   "cat": "anime",
+   "tags": [
+    "fireworks",
+    "festival",
+    "summer",
+    "lanterns",
+    "anime"
+   ],
+   "collections": [],
+   "img": "img/anime-17.webp",
+   "thumb": "thumbs/anime-17.webp",
+   "imgUrl": "https://evermoredesire.github.io/woow-walls/img/anime-17.webp",
+   "thumbUrl": "https://evermoredesire.github.io/woow-walls/thumbs/anime-17.webp",
+   "added": 4,
+   "bundled": false
+  },
+  {
+   "id": "anime-18",
+   "title": "Sunset Ferris Wheel",
+   "cat": "anime",
+   "tags": [
+    "ferris wheel",
+    "sunset",
+    "sea",
+    "anime",
+    "promenade"
+   ],
+   "collections": [
+    "golden"
+   ],
+   "img": "img/anime-18.webp",
+   "thumb": "thumbs/anime-18.webp",
+   "imgUrl": "https://evermoredesire.github.io/woow-walls/img/anime-18.webp",
+   "thumbUrl": "https://evermoredesire.github.io/woow-walls/thumbs/anime-18.webp",
+   "added": 4,
    "bundled": false
   }
  ]
